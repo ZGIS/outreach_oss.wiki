@@ -1,4 +1,4 @@
-## 1. Review OGC OWS Context GeoJSON Encoding Standard 14-055r2 ambiguities and GeoJSON conformity (Scala, Play Framework, Standards, GeoJSON)
+1. ## Review OGC OWS Context GeoJSON Encoding Standard 14-055r2 ambiguities and GeoJSON conformity (Scala, Play Framework, Standards, GeoJSON)
   
   OWS Context, or short OWC is a great geospatially enabled colections format, a real open standard. There are 
   two main encodings, Atom/RSS (XML) and GeoJSON. We have the GeoJSON implemented, but it is backend by the conceptual OWC classes, which should also easily map into ATOM/XML. We currently don't have a use case, but we could imagine, that using the Atom encosing would a great way to allow for RSS updates for public user collections.
