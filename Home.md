@@ -10,7 +10,7 @@ Find our GSoC ideas here [[GSoC ideas|GSoC Ideas 2018]] and get in touch :-)
 
 Join our Gitter Channel if you have any Questions:
 
-[Gitter.im Chat Z_GIS Lobby](https://gitter.im/Z_GIS/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+[Gitter.im Chat Z_GIS GSOC](https://gitter.im/Z_GIS/GSOC?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
 Have a quick look over our [[student proposal and application|GSoC 2018 Student Applications]] requirements, too.
 
