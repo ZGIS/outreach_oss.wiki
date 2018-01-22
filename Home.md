@@ -6,4 +6,4 @@ We use modern technologies such as Scala, TypeScript, Play Framework, Akka and A
 
 We are appying for Google Summer of Code 2018 (GSoC)
 
-Find our GSoC ideas here [[GSoC ideas|GsocIdeas2018]] and get in touch :-)
+Find our GSoC ideas here [[GSoC ideas|GSoC Ideas 2018]] and get in touch :-)
