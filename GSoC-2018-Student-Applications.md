@@ -4,3 +4,5 @@ If you'd like to participate, please have a look at our projects at https://zgis
 * e-mail address and preferred mode of communication (e.g. Skype, chat, e-mail)
 * project you are interested in and why
 * together we work out the specifics of your project and we would like you to include a weekly schedule of your activities. This way you get a head start and it will be easier to keep focussed throughout the coding phase
+
+We find that a weekly conference call is one of the most effective means of keeping in touch between students and mentors. We expect a thought-through time-line and project description in advance from the students that we discuss together already before and during the Student Application Period. We believe that this is the best way to stay in touch and make you a part of the team. We value your inputs, ideas and ultimately also your code contributions. And in order to achieve the latter we also want to work with with you in terms of code reviews for example.
