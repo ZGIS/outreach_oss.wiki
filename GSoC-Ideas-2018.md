@@ -29,3 +29,7 @@
 ### h) Improve the build system with sbt+Scala+Play and webpack+TypeScript+Angular updates, you name it (wrangling the sbt, jar or npm hell 😄 )
 
 - Every project has to deal with a good build system. We believe we have a reasonably well working CI/CD pipeline in place, from Github, to Travis to Docker builds and Kubernetes deployments. But software updates take time. If love DevOps, get in touch.
+
+### i) sharecropper.earth
+
+- sharecropper.earth is a geographic Web application for curating and communicating geographic information of cash crop cultivation considering environmental, social and economic impacts. The first prototype focuses on mapping large-scale palm oil plantations in south-east Asia to support the achievement of sustainable development goals. Extracted information from remote sensing images is combined with (crowd-sourced) land ownership data in a spatial database. Find more information on http://sharecropper.earth and https://zenodo.org/communities/sharecropper/.
