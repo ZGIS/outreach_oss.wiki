@@ -1,6 +1,6 @@
 1. ### OGC OWS Context Atom Encoding for GeoRSS enhancement
 
-  * _**Description:**_ OWS Context, or short OWC is a great geospatially enabled colections format, a real open standard. There are two main encodings, Atom/RSS (XML) and GeoJSON. We have the GeoJSON implemented, but it is backend by the conceptual OWC classes, which should also easily map into ATOM/XML. We would have the use case that using the OWC Atom enclosing would a great way to allow for RSS updates for public user collections.
+  * _**Description:**_ [OWS Context](http://www.opengeospatial.org/standards/owc), or short OWC is a great geospatially enabled collections format, a real open standard. There are two main encodings, Atom/RSS (XML) and GeoJSON. We have an implementation that supports [GeoJSON](https://github.com/ZGIS/smart-owc-geojson), but it is backend by the conceptual OWC classes. These should easily map to ATOM/XML. We think using OWC Atom feeds would be a great way to allow users to follow updates on public user collections. Your task would be to implement a solution.
 
   * _**Difficulty & Skills:**_ Easy to Intermediate / Scala, Play Framework, Standards, ATOM/XML
 
@@ -8,7 +8,7 @@
 
 2. ### Review OGC OWS Context GeoJSON Encoding Standard 14-055r2 ambiguities and GeoJSON conformity
 
-  * _**Description:**_ We think we have done a reasonable job of implementing GeoJSON and OWC. But the underlying spatial library Spatial4J does some assumptions that we haven't fully exploited yet, in particular things like coordinate order in polygons or data-line wrapping behaviour. If you think you can help us here, that'd be great. We need a better defined behaviour of treating coordinates and moving them back and forth from Spatial4J Bounding Box rectangles and GeoJSON polygons (here the coordinate order becomes important a the point of dateline wrap)
+  * _**Description:**_ We think we have done a reasonable job of implementing GeoJSON and OWC. But the underlying spatial library Spatial4J makes some assumptions that we haven't fully exploited yet, in particular things like coordinate order in polygons or data-line wrapping behaviour. If you think you can help us here, that'd be great. We need a better defined behaviour of treating coordinates and moving them back and forth from Spatial4J Bounding Box rectangles and GeoJSON polygons (here the coordinate order becomes important a the point of dateline wrap)
 
   * _**Difficulty & Skills:**_ Intermediate / Scala, Play Framework, Standards, GeoJSON
 
@@ -16,15 +16,15 @@
 
 3. ### Develop a great mapviewer based on collections, try different libraries
 
-  * _**Description:**_ The main aim of our platform services is making work with geospatial data easier. For this, obviously we should have a great seamless mapviewer experience. Our current mapviewer is based on OpenLayers 3. We want a flashy new mapviewer that can show different datasets and layers. It could be based on OpenLayers (latest version) or Leaflet if that works better. 
+  * _**Description:**_ The main aim of our platform services is making work with geospatial data easier. For this, obviously we should have a great seamless mapviewer experience. Our current mapviewer is based on [OpenLayers 3](https://openlayers.org/). We want a flashy new mapviewer that can show different datasets and layers by consuming [OWS Context](http://www.opengeospatial.org/standards/owc) documents. It could be based on OpenLayers (latest version) or [Leaflet](http://leafletjs.com/) if you can convince us that this works better. A perfect solution would provide a complete [Angular](https://angular.io/) component.
 
-  * _**Difficulty & Skills:**_ Easy to Intermediate / JavaScript, TypeScript, OpenLayers, Leaflet, Angular
+  * _**Difficulty & Skills:**_ Intermediate to Advanced / JavaScript, TypeScript, OpenLayers, Leaflet, Angular
 
   * _**Possible Mentors:**_ Steffen Reichel, Alex Kmoch
 
 4. ### Increase fields and accuracy for ISO Md_Metadata elements parsing and transform to OWC Context elements
 
-  * _**Description:**_ In our Metadata Index we use Akka Actors in ordr to distribute large XML parsing. Matadata records can be also nested and often complex. We are currently mostly only filtering a default subset, but it would be great to catch more cases in order to provide a better user experience for different data ecosystems.
+  * _**Description:**_ In our [Metadata Indexer](https://github.com/ZGIS/smart-csw-ingester) we use [Akka Actors](https://akka.io/) in order to distribute large XML parsing. [MD_Metadata](https://www.iso.org/standard/53798.html) records can be also nested and often complex. We are currently mostly only filtering a default subset, but it would be great to catch more cases in order to provide a better user experience for different data ecosystems.
 
   * _**Difficulty & Skills:**_ Intermediate to Advanced / Scala, Play Framework, Standards, XML parsing, ISO 19139 XML Metadata, Akka Actors
 
