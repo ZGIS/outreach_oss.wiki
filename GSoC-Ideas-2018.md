@@ -48,7 +48,7 @@
 
 7. ### Improve the build system with sbt+Scala+Play and webpack+TypeScript+Angular updates, you name it (wrangling the sbt, jar or npm hell 😄 )
 
-  * _**Description:**_  Every project has to deal with a good build system. We believe we have a reasonably well working CI/CD pipeline in place for the backend services with SBT-based and Frontend with Webpack, with a build-test-deploy pipeline from Github, to Travis to Docker builds and Kubernetes deployments. But software updates take time. If love DevOps, get in touch. we want to overhaul the system and need someone to test new configurations and newer versions of build dependencies.
+  * _**Description:**_  Every project has to deal with a good build system. We believe we have a reasonably well working CI/CD pipeline in place. [SBT](https://www.scala-sbt.org/)-based for the backend services and [webpack](https://webpack.js.org/)-based for the frontend. [Travis](https://travis-ci.org/) controls a build-test-deploy pipeline from Github, to [Docker](https://www.docker.com/) builds and [Kubernetes](https://kubernetes.io/) deployments into the Google cloud. But software updates still take time and need some manual steps that we'd like to automate further. So if you love DevOps, get in touch. We want to overhaul the system and need someone to implement and test new configurations and newer versions of build dependencies.
 
   * _**Difficulty & Skills:**_ Intermediate / sbt+Scala+Play OR webpack+TypeScript+Angular, Kubernetes, Travis CI, DevOps
 
