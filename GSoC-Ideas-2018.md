@@ -8,7 +8,7 @@
 
 2. ### Review OGC OWS Context GeoJSON Encoding Standard 14-055r2 ambiguities and GeoJSON conformity
 
-  * _**Description:**_ We think we have done a reasonable job of implementing GeoJSON and OWC. But the underlying spatial library Spatial4J makes some assumptions that we haven't fully exploited yet, in particular things like coordinate order in polygons or data-line wrapping behaviour. If you think you can help us here, that'd be great. We need a better defined behaviour of treating coordinates and moving them back and forth from Spatial4J Bounding Box rectangles and GeoJSON polygons (here the coordinate order becomes important a the point of dateline wrap)
+  * _**Description:**_ We think we have done a reasonable job of implementing GeoJSON and OWC. But the underlying spatial library [Spatial4J](https://github.com/locationtech/spatial4j) makes some assumptions that we haven't fully explored yet, in particular things like coordinate order in polygons or data-line wrapping behaviour. If you think you can help us here, that'd be great. We need a better defined behaviour of treating coordinates and moving them back and forth from Spatial4J Bounding Box rectangles and GeoJSON polygons (here the coordinate order becomes important a the point of dateline wrap)
 
   * _**Difficulty & Skills:**_ Intermediate / Scala, Play Framework, Standards, GeoJSON
 
@@ -24,7 +24,7 @@
 
 4. ### Increase fields and accuracy for ISO Md_Metadata elements parsing and transform to OWC Context elements
 
-  * _**Description:**_ In our [Metadata Indexer](https://github.com/ZGIS/smart-csw-ingester) we use [Akka Actors](https://akka.io/) in order to distribute large XML parsing. [MD_Metadata](https://www.iso.org/standard/53798.html) records can be also nested and often complex. We are currently mostly only filtering a default subset, but it would be great to catch more cases in order to provide a better user experience for different data ecosystems.
+  * _**Description:**_ In our [Metadata Indexer](https://github.com/ZGIS/smart-csw-ingester) we use [Akka Actors](https://akka.io/) in order to distribute large XML parsing and index geographic metadata into a [Lucene](https://lucene.apache.org/) index. [MD_Metadata](https://www.iso.org/standard/53798.html) records can be nested and often complex. We are currently mostly only filtering a default subset. To cover more use-cases and have a more flexible and powerful way to index and search for those documents, it would be great to have a configurable indexer. You'd feed it with catalog urls and a mapping von how to index each and it provides a unified index over all configured catalogues.
 
   * _**Difficulty & Skills:**_ Intermediate to Advanced / Scala, Play Framework, Standards, XML parsing, ISO 19139 XML Metadata, Akka Actors
 
